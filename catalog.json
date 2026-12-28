@@ -13,6 +13,13 @@
       "url": "updates/reiman-update-1.0-r11.sh",
       "sha256": "4d4ccea138d3a873369f726d6d227ae640a2070f3ac4834732b78b975d357f0c",
       "size": 305503
+    },
+    {
+      "version": "1.0-r12",
+      "title": "Every program you download shows up under Programs, Alt+Tab lists only your apps, and app windows stay hidden while Reiman is locked.",
+      "url": "updates/reiman-update-1.0-r12.sh",
+      "sha256": "1f1c35e39cbdc64dcb6f774d0ed0df47b5b1e0cfcb68aae6d8911e3a2bf5c6c2",
+      "size": 309597
     }
   ],
   "apps": [
