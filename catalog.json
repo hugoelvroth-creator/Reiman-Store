@@ -8,5 +8,27 @@
       "size": 300391
     }
   ],
-  "apps": []
+  "apps": [
+    {
+      "id": "flightsim",
+      "name": "Flight Game",
+      "tagline": "Fly a Boeing 757",
+      "desc": "Fly a Boeing 757 between two airports on the Norrvik coast. Start on the runway or 5 km before landing. You need a keyboard to fly.",
+      "category": "Games",
+      "dev": "Hugo",
+      "version": "1.0",
+      "url": "apps/flightsim/flightsim-1.0.tar.gz",
+      "sha256": "d877c107b409c9665f95eda0d438e2b32c91a4c089595363fb7bbc93e4e3b2ff",
+      "size": 64135873,
+      "exec": "run.sh",
+      "appId": "Flight game",
+      "icon": "apps/flightsim/icon.png",
+      "features": [
+        "Two airports and four runways",
+        "Take-off, landing and stalls",
+        "Four cameras",
+        "Low, Medium and High graphics"
+      ]
+    }
+  ]
 }
