@@ -6,6 +6,13 @@
       "url": "updates/reiman-update-1.0-r10.sh",
       "sha256": "5ff0a481b2dc3909a845ca10a5d8ee3c9390ca4c0610ede32066fc18aec68954",
       "size": 300391
+    },
+    {
+      "version": "1.0-r11",
+      "title": "Storage shows your real disk, Bluetooth works for real, About shows the real version, and games open fitted between the top bar and the taskbar.",
+      "url": "updates/reiman-update-1.0-r11.sh",
+      "sha256": "4d4ccea138d3a873369f726d6d227ae640a2070f3ac4834732b78b975d357f0c",
+      "size": 305503
     }
   ],
   "apps": [
