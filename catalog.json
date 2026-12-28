@@ -1,0 +1,12 @@
+{
+  "updates": [
+    {
+      "version": "1.0-r10",
+      "title": "Reiman Store downloads updates and apps from the internet, and Claude can open sign-in windows for connectors like GitHub.",
+      "url": "updates/reiman-update-1.0-r10.sh",
+      "sha256": "5ff0a481b2dc3909a845ca10a5d8ee3c9390ca4c0610ede32066fc18aec68954",
+      "size": 300391
+    }
+  ],
+  "apps": []
+}
