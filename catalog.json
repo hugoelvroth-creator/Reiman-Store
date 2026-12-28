@@ -20,6 +20,13 @@
       "url": "updates/reiman-update-1.0-r12.sh",
       "sha256": "1f1c35e39cbdc64dcb6f774d0ed0df47b5b1e0cfcb68aae6d8911e3a2bf5c6c2",
       "size": 309597
+    },
+    {
+      "version": "1.0-r13",
+      "title": "Fixes apps being minimized: locking no longer hides your windows, and Reiman doesn't lock itself while you're using another app.",
+      "url": "updates/reiman-update-1.0-r13.sh",
+      "sha256": "7fb3beff9643eb14b5c249ee6422ee8958aa5edf2bc781fa8f38e6ef67865e3b",
+      "size": 309729
     }
   ],
   "apps": [
