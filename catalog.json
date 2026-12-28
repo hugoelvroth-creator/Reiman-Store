@@ -28,7 +28,8 @@
         "Take-off, landing and stalls",
         "Four cameras",
         "Low, Medium and High graphics"
-      ]
+      ],
+      "input": "Keyboard"
     }
   ]
 }
