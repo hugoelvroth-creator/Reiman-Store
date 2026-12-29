@@ -27,6 +27,13 @@
       "url": "updates/reiman-update-1.0-r13.sh",
       "sha256": "7fb3beff9643eb14b5c249ee6422ee8958aa5edf2bc781fa8f38e6ef67865e3b",
       "size": 309729
+    },
+    {
+      "version": "1.0-r14",
+      "title": "Fixes Reiman dropping to safe graphics after updates and the extra Reiman PRO windows. Closing the lid or pressing Windows + L now locks.",
+      "url": "updates/reiman-update-1.0-r14.sh",
+      "sha256": "d3109c7f8e8ef84e8bfda8ea1a33f8763a2fd533e36bc805eb5a51697264dff3",
+      "size": 311436
     }
   ],
   "apps": [
